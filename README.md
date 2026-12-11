@@ -29,16 +29,16 @@ The tester adds its own folder name to your libft `.gitignore`, so it is not sub
 
 ### Additional checks
 
-| Test | Checks |
-|---|---|
-| Makefile | rules `all`, `clean`, `fclean`, `re` work |
-| Forbidden functions | only `malloc`, `free`, `write` used (`nm`) |
-| Files in your project | all required files exist |
-| Mandatory files in your repo | all required files tracked by git |
-| Total files in your repo | no extra files in git |
-| Files not up to date | no uncommitted changes |
-| Valgrind | memory leaks, invalid memory access |
-| Extended tests | buffer overflows, use after free, undefined behaviour (ASan, UBSan) |
+| Test                         | Checks                                                              |
+| ---------------------------- | ------------------------------------------------------------------- |
+| Makefile                     | Checks if `all`, `clean`, `fclean`, `re` work/ exist                |
+| Forbidden functions          | any other than `malloc`, `free`, `write`, `ft_*`  were used (`nm`)  |
+| Files in your project        | all required files exist                                            |
+| Mandatory files in your repo | all required files tracked by git                                   |
+| Total files in your repo     | no extra files in git                                               |
+| Files not up to date         | no uncommitted changes                                              |
+| Valgrind                     | memory leaks, invalid memory access                                 |
+| Extended tests               | buffer overflows, use after free, undefined behaviour (ASan, UBSan) |
 
 ### Optional testers
 
@@ -48,6 +48,9 @@ The tester adds its own folder name to your libft `.gitignore`, so it is not sub
 | Tripouille/libftTester | additional function tests |
 
 Both are cloned only if you answer `y`.
+
+### FOUND A BUG?
+Contact me shur@student.42Berlin.de
 
 ## License
 
